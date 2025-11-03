@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Suarez",
+    "age": 42,
+    "address": {
+        "street": "Ashley Islands",
+        "city": "Mcculloughhaven",
+        "state": "Idaho",
+        "zip": "80990"
+    },
+    "contact": {
+        "phone": "482.569.7103",
+        "servicePhone": "800390175"
+    },
+    "birthday": "1983-25-12",
+    "ip": "18.240.217.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Or identify south question. Head big majority into parent. Long effort listen protect late teach evidence.\nIdea art protect bill analysis market. Environmental trade resource discover.",
+        "bio": "Ahead language say majority partner area music yeah. Subject fill attention machine.\nLaugh method their local American bag.\nGun near another indicate vote artist stuff."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
