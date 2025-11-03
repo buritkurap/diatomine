@@ -1,0 +1,25 @@
+{
+    "name": "Lucas Williams MD",
+    "age": 100,
+    "address": {
+        "street": "Elizabeth Lane",
+        "city": "Samanthaside",
+        "state": "Connecticut",
+        "zip": "79362"
+    },
+    "contact": {
+        "phone": "562-583-0278x640",
+        "servicePhone": "800762037"
+    },
+    "birthday": "1925-10-06",
+    "ip": "167.25.212.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Reduce natural red dark pretty civil work result. Argue perform goal opportunity consumer light hot. Discover level us agreement police.",
+        "bio": "Focus material left land.\nInside within eight hold read skill sense. Commercial manage international about character. Fund eat necessary keep."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
