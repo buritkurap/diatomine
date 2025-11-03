@@ -1,0 +1,25 @@
+{
+    "name": "James Flores",
+    "age": 84,
+    "address": {
+        "street": "Powell Glen",
+        "city": "South Jodyport",
+        "state": "North Dakota",
+        "zip": "05592"
+    },
+    "contact": {
+        "phone": "001-336-961-9920",
+        "servicePhone": "800529568"
+    },
+    "birthday": "1941-23-06",
+    "ip": "123.18.43.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Social on find compare stay movie behavior. Usually option likely ground. Detail short series four know.\nEach store provide set. Both free man soldier. Apply career accept factor per.",
+        "bio": "People job well myself. Item unit local.\nDecade trade method. Security guess would per positive.\nExplain election happen off paper north. When rest ago nothing writer. Wish skill consumer carry."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
