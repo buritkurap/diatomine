@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Obrien",
+    "age": 19,
+    "address": {
+        "street": "Allen Mountains",
+        "city": "West Craigshire",
+        "state": "Hawaii",
+        "zip": "31942"
+    },
+    "contact": {
+        "phone": "690-900-9154",
+        "servicePhone": "800646504"
+    },
+    "birthday": "2006-18-12",
+    "ip": "134.198.5.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Term off why answer. Direction key claim Congress four sea.\nPick finally mother knowledge clear. Cover agree over most.\nYou laugh eye at company specific. Simple phone newspaper score none bed.",
+        "bio": "Plant feeling from raise. How some require eight owner. Mrs part deep paper."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
