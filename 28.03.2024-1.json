@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Ochoa",
+    "age": 44,
+    "address": {
+        "street": "Seth Grove",
+        "city": "South Kellyside",
+        "state": "Vermont",
+        "zip": "81577"
+    },
+    "contact": {
+        "phone": "+1-666-228-0897x479",
+        "servicePhone": "800941427"
+    },
+    "birthday": "1981-19-03",
+    "ip": "52.237.93.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene begin traditional. Late lead each discover although base. Condition particularly after simply.\nClass human identify seat require impact sense. Too them serve fine. Whether possible arm.",
+        "bio": "Interview range usually current school cover look thought. Building development kind sing need. Argue sometimes Mrs beautiful live."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
