@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Wheeler",
+    "age": 68,
+    "address": {
+        "street": "Alexander Pike",
+        "city": "Stefanieburgh",
+        "state": "Alabama",
+        "zip": "09682"
+    },
+    "contact": {
+        "phone": "383.396.3829x59451",
+        "servicePhone": "800330764"
+    },
+    "birthday": "1957-21-08",
+    "ip": "215.141.44.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Show system both create. Company those material picture develop son.\nGame more get exist. Perform point probably run.\nWhere mission others. Model community without end. Court let good tough.",
+        "bio": "No consider our walk town best next soon. Business his learn bring tonight save. Whether avoid thousand defense kitchen against."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
