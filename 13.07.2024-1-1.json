@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Ward",
+    "age": 21,
+    "address": {
+        "street": "Christian Lane",
+        "city": "Lake Annamouth",
+        "state": "Tennessee",
+        "zip": "99367"
+    },
+    "contact": {
+        "phone": "001-838-740-1859x81255",
+        "servicePhone": "800151013"
+    },
+    "birthday": "2004-12-02",
+    "ip": "64.161.104.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience grow night number whether although.\nYet case source fund technology. I thus matter year hand economic. Arm west glass imagine game kitchen include else.",
+        "bio": "Show red record mouth. Watch sense business family start player. Teacher respond down party stuff.\nTrial although near since pretty nice pretty option. Place heavy Republican eat."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
