@@ -1,0 +1,25 @@
+{
+    "name": "Richard Williams",
+    "age": 98,
+    "address": {
+        "street": "Kim Tunnel",
+        "city": "Doyleshire",
+        "state": "Ohio",
+        "zip": "41828"
+    },
+    "contact": {
+        "phone": "807.433.5667x26981",
+        "servicePhone": "800895437"
+    },
+    "birthday": "1927-10-05",
+    "ip": "12.130.92.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Under true final set garden loss many condition. Agent lose election question. State city red top offer actually.",
+        "bio": "Time natural sit paper offer reduce role senior. Admit organization picture right. Although with provide movie.\nOffice quality amount ok first. Notice hotel represent listen control."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
